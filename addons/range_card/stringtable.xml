@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="RangeCard">
+    <Package name="range_card">
+        <Container name="Item">
+            <Key ID="STR_RC_RangeCard_Name">
+                <English>Range Card</English>
+            </Key>
+            <Key ID="STR_RC_RangeCard_Desc">
+                <English>A blank range card. Use the ACE Self-Interaction menu to open and sketch defensive fires and sectors.</English>
+            </Key>
+        </Container>
+        <Container name="Actions">
+            <Key ID="STR_RC_OpenRangeCard">
+                <English>Open Range Card</English>
+            </Key>
+        </Container>
+        <Container name="Tools">
+            <Key ID="STR_RC_Undo">
+                <English>Undo</English>
+            </Key>
+            <Key ID="STR_RC_Clear">
+                <English>Clear</English>
+            </Key>
+            <Key ID="STR_RC_Close">
+                <English>Close</English>
+            </Key>
+            <Key ID="STR_RC_PenBlack">
+                <English>Black pen</English>
+            </Key>
+            <Key ID="STR_RC_PenGrey">
+                <English>Grey pen</English>
+            </Key>
+            <Key ID="STR_RC_PenRed">
+                <English>Red pen</English>
+            </Key>
+            <Key ID="STR_RC_ToolPen">
+                <English>Pen</English>
+            </Key>
+            <Key ID="STR_RC_ToolPenTip">
+                <English>Freehand pen</English>
+            </Key>
+            <Key ID="STR_RC_ToolLine">
+                <English>Line</English>
+            </Key>
+            <Key ID="STR_RC_ToolLineTip">
+                <English>Straight line: press at the start, drag, release at the end. Hold Shift to snap to 15° steps.</English>
+            </Key>
+            <Key ID="STR_RC_ToolErase">
+                <English>Erase</English>
+            </Key>
+            <Key ID="STR_RC_ToolEraseTip">
+                <English>Eraser: drag over ink to rub it out. Undo puts it back.</English>
+            </Key>
+            <Key ID="STR_RC_ToolText">
+                <English>Text</English>
+            </Key>
+            <Key ID="STR_RC_ToolTextTip">
+                <English>Text note: click anywhere on the card and type. Clear the text (or erase it) to remove a note.</English>
+            </Key>
+            <Key ID="STR_RC_MaxNotes">
+                <English>This page already has %1 text notes.</English>
+            </Key>
+            <Key ID="STR_RC_ClearTip">
+                <English>Erase all drawing and text notes on this page (click twice to confirm)</English>
+            </Key>
+            <Key ID="STR_RC_Confirm">
+                <English>Confirm?</English>
+            </Key>
+        </Container>
+        <Container name="Pages">
+            <Key ID="STR_RC_PageOf">
+                <English>Page %1 / %2</English>
+            </Key>
+            <Key ID="STR_RC_PrevPage">
+                <English>Previous page</English>
+            </Key>
+            <Key ID="STR_RC_NextPage">
+                <English>Next page</English>
+            </Key>
+            <Key ID="STR_RC_NewPage">
+                <English>New Page</English>
+            </Key>
+            <Key ID="STR_RC_DeletePage">
+                <English>Delete Page</English>
+            </Key>
+            <Key ID="STR_RC_DeletePageTip">
+                <English>Delete this page (click twice to confirm)</English>
+            </Key>
+            <Key ID="STR_RC_MaxPages">
+                <English>Range card is full (%1 pages). Delete a page first.</English>
+            </Key>
+            <Key ID="STR_RC_PageFull">
+                <English>This page is full. Start a new page.</English>
+            </Key>
+            <Key ID="STR_RC_PageN">
+                <English>Page %1</English>
+            </Key>
+        </Container>
+        <Container name="Handover">
+            <Key ID="STR_RC_GiveCopy">
+                <English>Give Copy</English>
+            </Key>
+            <Key ID="STR_RC_HandOver">
+                <English>Hand Over</English>
+            </Key>
+            <Key ID="STR_RC_Sending">
+                <English>Sending %1 to %2...</English>
+            </Key>
+            <Key ID="STR_RC_GaveCopy">
+                <English>Gave a copy of %1 to %2.</English>
+            </Key>
+            <Key ID="STR_RC_HandedOver">
+                <English>Handed %1 over to %2.</English>
+            </Key>
+            <Key ID="STR_RC_ReceivedCopy">
+                <English>%1 gave you a copy of a range card page. Saved as %2.</English>
+            </Key>
+            <Key ID="STR_RC_ReceivedHandover">
+                <English>%1 handed you a range card page. Saved as %2.</English>
+            </Key>
+            <Key ID="STR_RC_ReceiveFull">
+                <English>%1 tried to give you a range card page, but your card is full (%2 pages).</English>
+            </Key>
+            <Key ID="STR_RC_FailFull">
+                <English>%1's range card is full (%2 pages). Nothing was sent.</English>
+            </Key>
+            <Key ID="STR_RC_FailNoCard">
+                <English>%1 has no range card. Nothing was sent.</English>
+            </Key>
+            <Key ID="STR_RC_FailInvalid">
+                <English>%1 could not accept the page. Nothing was sent.</English>
+            </Key>
+            <Key ID="STR_RC_NoResponse">
+                <English>No response from %1. You still have the page.</English>
+            </Key>
+            <Key ID="STR_RC_TransferPending">
+                <English>That page is already being handed over.</English>
+            </Key>
+        </Container>
+    </Package>
+</Project>

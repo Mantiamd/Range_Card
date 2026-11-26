@@ -1,0 +1,92 @@
+[h1]RANGE CARD[/h1]
+
+A paper range card for Arma 3. Carry a [b]Standard Range Card (DA Form 5517)[/b], open it from the ACE self-interaction menu and fill it in like a gunner in the field. Sketch your sectors of fire, rule your sector limits, fill in the data section and target table, and leave notes anywhere on the card. Your cards are saved to your profile and survive restarts. You can hand a page to a teammate or give them a copy.
+
+[i]Requires CBA_A3 and ACE3. Works on dedicated servers.[/i]
+
+[hr][/hr]
+
+[h1]FEATURES[/h1]
+
+[b]Drawing[/b]
+[list]
+[*] [b]Pen[/b]: freehand drawing with the mouse.
+[*] [b]Line[/b]: press, drag and release for a straight line with a live preview. Hold [b]Shift[/b] to snap to 15° steps.
+[*] [b]Erase[/b]: rubs out only the ink under the eraser and splits lines cleanly, so you can trim a sector line or cut a gap in it.
+[*] [b]Three pen colours[/b]: black, grey and red. Each stroke keeps its colour.
+[*] [b]Undo[/b] steps back through drawing, lines and erasing. [b]Clear[/b] wipes the page and needs a second click to confirm.
+[/list]
+
+[b]Writing[/b]
+[list]
+[*] Every printed field can be typed in: SQD / PLT / CO, Position Identification, Date, Weapon, "Each circle equals ___ meters", all 36 cells of the target table and Remarks.
+[*] [b]Text tool[/b]: click anywhere on the card to place a note in your pen colour. Notes fit their text and can be erased like ink.
+[*] Typed text has no border or background, so it reads as if written on the form.
+[/list]
+
+[b]Pages and saving[/b]
+[list]
+[*] Up to [b]5 pages[/b] per player, so a new card doesn't overwrite an old one.
+[*] Everything is saved to your Arma profile automatically and carries over between missions, servers and restarts.
+[/list]
+
+[b]Sharing[/b]
+[list]
+[*] Use ACE interaction on another player to [b]Give Copy[/b] (you keep it) or [b]Hand Over[/b] (it moves to them).
+[*] A handed-over page is only removed from your card once the other player's game confirms it was received. If their card is full, they have no card or they don't answer, you keep your page.
+[/list]
+
+[hr][/hr]
+
+[h1]HOW TO USE[/h1]
+
+[b]1. Get a range card[/b]
+Find [b]Range Card[/b] with the misc items in the Arsenal, add it to a loadout or crate in Eden, or use:
+[code]player addItem "RC_RangeCard";[/code]
+
+[b]2. Open it[/b]
+[b]ACE Self-Interaction → Open Range Card[/b] (only shown while you carry a card).
+
+[b]3. The toolbar[/b]
+[list]
+[*] [b]Colour swatches[/b]: pick black, grey or red.
+[*] [b]Pen / Line / Erase / Text[/b]: pick a tool. The selected one has a white frame.
+[*] [b]Undo[/b] the last action, [b]Clear[/b] the page (click twice), [b]Close[/b] to save and exit ([b]Esc[/b] works too).
+[*] Below the card: [b]< Page >[/b], [b]New Page[/b] and [b]Delete Page[/b] (click twice).
+[/list]
+
+[b]4. Fill in the form[/b]
+Click any printed field and type. Clicking a field never draws, and the field you're typing in is faintly highlighted.
+
+[b]5. Text notes[/b]
+Pick [b]Text[/b], click where you want the note, and type. To remove one, delete its text and click away, or rub it out with [b]Erase[/b] ([b]Undo[/b] brings it back).
+
+[b]6. Share a page[/b]
+Face a teammate who carries a range card: [b]Interact → Range Card → Give Copy[/b] or [b]Hand Over → Page n[/b]. The page arrives as a new page on their card.
+
+[b]Saving[/b]
+Automatic: the card saves when you close it or change pages. Saves belong to your profile, not the item. A dropped card doesn't carry your drawings, so use Hand Over to pass a page on.
+
+[hr][/hr]
+
+[h1]LIMITS[/h1]
+[list]
+[*] 5 pages per player
+[*] 500 strokes and 40 text notes per page
+[*] Field lengths match the printed boxes
+[/list]
+
+[hr][/hr]
+
+[h1]REQUIREMENTS[/h1]
+[list]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=450814997]CBA_A3[/url]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=463939057]ACE3[/url]
+[/list]
+
+[b]Servers:[/b] copy [i]keys/Range_Card.bikey[/i] into your server's keys folder.
+
+[hr][/hr]
+
+[b]Source and issues:[/b] [url=https://github.com/Mantiamd/Range_Card]github.com/Mantiamd/Range_Card[/url]
+[b]Author:[/b] GoonSix · [url=https://www.patreon.com/GoonSix]Support on Patreon[/url]

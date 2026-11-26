@@ -1,0 +1,11 @@
+name = "Range Card";
+author = "GoonSix";
+picture = "mod.paa";
+logoSmall = "mod.paa";
+logo = "mod.paa";
+logoOver = "mod.paa";
+tooltip = "Range Card";
+tooltipOwned = "Range Card";
+overview = "A carryable range card (DA Form 5817). Open it from the ACE Self-Interaction menu and sketch sectors and defensive fires freehand. Requires CBA_A3 and ACE3.";
+action = "";
+actionName = "";
