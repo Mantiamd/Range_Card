@@ -6,6 +6,6 @@ logo = "mod.paa";
 logoOver = "mod.paa";
 tooltip = "Range Card";
 tooltipOwned = "Range Card";
-overview = "A carryable range card (DA Form 5817). Open it from the ACE Self-Interaction menu and sketch sectors and defensive fires freehand. Requires CBA_A3 and ACE3.";
+overview = "A carryable Standard Range Card (DA Form 5517). Open it from the ACE Self-Interaction menu to sketch sectors, rule lines, fill in the form and add notes. Saved to your profile, with up to 5 pages that you can hand to teammates. Requires CBA_A3 and ACE3.";
 action = "";
 actionName = "";

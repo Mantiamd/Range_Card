@@ -30,7 +30,7 @@
 // constant per printed cell; the class in RscRangeCard_cells.hpp and the
 // row in fnc_openRangeCard.sqf's _cells table use the same name. Cell IDs
 // mirror the labels printed on the card art (SQD/PLT/CO in the top-left
-// block of the standard DA Form 5817 template).
+// block of the Standard Range Card, DA Form 5517).
 #define IDC_RC_CELL_SQD     8830
 #define IDC_RC_CELL_PLT     8831
 #define IDC_RC_CELL_CO      8832

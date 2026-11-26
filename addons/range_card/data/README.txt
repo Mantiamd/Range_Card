@@ -11,5 +11,3 @@ Textures used by the addon (Arma .paa format):
                       so update them if the art changes.
 
   icon_ca.paa         Inventory / ACE action icon (also used as mod.paa).
-
-  ircon_ca.paa        Unused duplicate of icon_ca.paa (likely a typo copy).
